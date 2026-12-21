@@ -1,0 +1,10 @@
+=== addr ===
+4: veth2@if5: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    link/ether 8a:1a:50:b8:7a:21 brd ff:ff:ff:ff:ff:ff link-netns ns1
+    inet 10.0.0.50/24 brd 10.0.0.255 scope global dynamic veth2
+       valid_lft 3404sec preferred_lft 3404sec
+=== route ===
+default via 10.0.0.1 dev veth2 
+10.0.0.0/24 dev veth2 proto kernel scope link src 10.0.0.50 
+=== dig ===
+10.0.0.99

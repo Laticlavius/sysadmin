@@ -1,0 +1,2 @@
+UNCONN 0      0            0.0.0.0:53        0.0.0.0:*    users:(("dnsmasq",pid=48365,fd=4))
+UNCONN 0      0               [::]:53           [::]:*    users:(("dnsmasq",pid=48365,fd=6))
