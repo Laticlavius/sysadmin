@@ -14,6 +14,6 @@
 - [Lab 01 — Network namespaces + veth](sysadmin-practice/01-namespaces-veth/)
 - [Lab 02 — DNS via dnsmasq](sysadmin-practice/02-dns-dnsmasq/)
 - [Lab 03 — DHCP DORA](sysadmin-practice/03-dhcp-dora/)
-- [Lab 03 — DHCP DORA](sysadmin-practice/04-nginx-502/)
+- [Lab 04 — NGINX 502](sysadmin-practice/04-nginx-502/)
 
 Каждая лаба содержит цель, ход работы, разбор ошибок и вывод команд в `evidence/`.
