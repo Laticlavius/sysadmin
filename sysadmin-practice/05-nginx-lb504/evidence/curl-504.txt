@@ -1,0 +1,14 @@
+HTTP/1.1 504 Gateway Time-out
+Server: nginx/1.18.0 (Ubuntu)
+Date: Fri, 25 Dec 2026 11:07:37 GMT
+Content-Type: text/html
+Content-Length: 176
+Connection: keep-alive
+
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><center>nginx/1.18.0 (Ubuntu)</center>
+</body>
+</html>
