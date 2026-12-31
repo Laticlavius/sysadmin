@@ -1,0 +1,5 @@
+node_cpu_seconds_total{cpu="0",mode="idle"} 513.62
+node_cpu_seconds_total{cpu="0",mode="iowait"} 0.78
+node_cpu_seconds_total{cpu="0",mode="irq"} 0
+node_cpu_seconds_total{cpu="0",mode="nice"} 0
+node_cpu_seconds_total{cpu="0",mode="softirq"} 3.46
